@@ -42,11 +42,13 @@
   --font-mono: Menlo, monospace;
   --radius: 1.3rem;
   
-  /* Portfolio specific colors */
-  --portfolio-primary: hsl(258, 86%, 67%);
-  --portfolio-secondary: hsl(217, 91%, 60%);
-  --portfolio-accent: hsl(42, 87%, 55%);
-  --portfolio-gradient: linear-gradient(135deg, hsl(258, 86%, 67%) 0%, hsl(217, 91%, 60%) 100%);
+  /* Portfolio specific colors - Olive Garden Feast */
+  --portfolio-primary: #60C338;
+  --portfolio-secondary: #2C3618;
+  --portfolio-accent: #DDABE0;
+  --portfolio-warm: #BCC625;
+  --portfolio-gradient: linear-gradient(135deg, #60C338 0%, #2C3618 100%);
+  --portfolio-warm-gradient: linear-gradient(135deg, #DDABE0 0%, #BCC625 100%);
 }
 
 .dark {
@@ -98,7 +100,7 @@
   }
   
   .hero-gradient {
-    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(59, 130, 246, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(96, 195, 56, 0.1) 0%, rgba(44, 54, 24, 0.1) 100%);
   }
   
   .navbar-blur {
@@ -112,7 +114,7 @@
   
   .skill-badge:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+    box-shadow: 0 8px 25px rgba(96, 195, 56, 0.3);
   }
   
   .project-card {

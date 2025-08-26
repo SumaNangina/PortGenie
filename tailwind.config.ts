@@ -22,11 +22,11 @@ export default {
           foreground: "var(--popover-foreground)",
         },
         primary: {
-          DEFAULT: "var(--portfolio-primary)",
+          DEFAULT: "#60C338",
           foreground: "var(--primary-foreground)",
         },
         secondary: {
-          DEFAULT: "var(--portfolio-secondary)",
+          DEFAULT: "#2C3618",
           foreground: "var(--secondary-foreground)",
         },
         muted: {
@@ -34,7 +34,7 @@ export default {
           foreground: "var(--muted-foreground)",
         },
         accent: {
-          DEFAULT: "var(--portfolio-accent)",
+          DEFAULT: "#DDABE0",
           foreground: "var(--accent-foreground)",
         },
         destructive: {

@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { Download, Rocket } from "lucide-react";
-import outdoorPortraitPath from "@assets/20250109_154802_1756203671096.jpg";
+import indoorPortraitPath from "@assets/6262e0e9-bdb1-450c-b821-6ef503ff08a0_1756203686523.jpg";
 
 export default function Hero() {
   const { ref, isVisible } = useScrollAnimation();
@@ -30,12 +30,12 @@ export default function Hero() {
             className="text-center lg:text-left"
           >
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-poppins font-bold text-white mb-6" data-testid="hero-title">
-              Hi, I'm <span className="text-yellow-300">SumaSri</span>
+              Hi, I'm <span className="text-orange-300">SumaSri</span>
             </h1>
-            <h2 className="text-xl sm:text-2xl text-blue-100 mb-8 font-inter" data-testid="hero-subtitle">
+            <h2 className="text-xl sm:text-2xl text-gray-100 mb-8 font-inter" data-testid="hero-subtitle">
               Full-Stack Developer | Data Analyst | AI Enthusiast
             </h2>
-            <p className="text-lg text-blue-50 mb-10 max-w-2xl" data-testid="hero-description">
+            <p className="text-lg text-gray-50 mb-10 max-w-2xl" data-testid="hero-description">
               Passionate Computer Science student building innovative solutions with React, Python, and AI technologies.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
@@ -67,7 +67,7 @@ export default function Hero() {
             <div className="relative">
               <div className="w-80 h-80 rounded-full overflow-hidden border-8 border-white shadow-2xl">
                 <img
-                  src={outdoorPortraitPath}
+                  src={indoorPortraitPath}
                   alt="SumaSri Nangina - Professional Portrait"
                   className="w-full h-full object-cover"
                   data-testid="hero-profile-image"

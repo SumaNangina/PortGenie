@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { Code, BarChart3, Brain, GraduationCap } from "lucide-react";
-import indoorPortraitPath from "@assets/6262e0e9-bdb1-450c-b821-6ef503ff08a0_1756203686523.jpg";
+import outdoorPortraitPath from "@assets/20250109_154802_1756203671096.jpg";
 
 export default function About() {
   const { ref, isVisible } = useScrollAnimation();
@@ -58,8 +58,8 @@ export default function About() {
             <div className="relative">
               <div className="rounded-2xl overflow-hidden shadow-2xl">
                 <img
-                  src={indoorPortraitPath}
-                  alt="SumaSri Nangina - Indoor Portrait"
+                  src={outdoorPortraitPath}
+                  alt="SumaSri Nangina - Outdoor Portrait"
                   className="w-full h-96 object-cover"
                   data-testid="about-portrait-image"
                 />
