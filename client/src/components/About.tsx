@@ -11,7 +11,7 @@ export default function About() {
       icon: Code,
       title: "Full-Stack Development",
       description: "React, Node.js, Express, MySQL, MongoDB",
-      gradient: "from-purple-50 to-blue-50",
+      gradient: "from-red-50 to-blue-50",
     },
     {
       icon: BarChart3,
@@ -23,7 +23,7 @@ export default function About() {
       icon: Brain,
       title: "AI & Machine Learning",
       description: "TensorFlow, Keras, CNNs",
-      gradient: "from-purple-50 to-pink-50",
+      gradient: "from-blue-50 to-red-50",
     },
     {
       icon: GraduationCap,

@@ -42,13 +42,14 @@
   --font-mono: Menlo, monospace;
   --radius: 1.3rem;
   
-  /* Portfolio specific colors - Olive Garden Feast */
-  --portfolio-primary: #60C338;
-  --portfolio-secondary: #2C3618;
-  --portfolio-accent: #DDABE0;
-  --portfolio-warm: #BCC625;
-  --portfolio-gradient: linear-gradient(135deg, #60C338 0%, #2C3618 100%);
-  --portfolio-warm-gradient: linear-gradient(135deg, #DDABE0 0%, #BCC625 100%);
+  /* Portfolio specific colors - Red Blue Palette */
+  --portfolio-primary: #E63946;
+  --portfolio-secondary: #457B9D;
+  --portfolio-accent: #A8DADC;
+  --portfolio-light: #F1FAEE;
+  --portfolio-dark: #1D3557;
+  --portfolio-gradient: linear-gradient(135deg, #E63946 0%, #457B9D 100%);
+  --portfolio-blue-gradient: linear-gradient(135deg, #457B9D 0%, #1D3557 100%);
 }
 
 .dark {
@@ -100,7 +101,7 @@
   }
   
   .hero-gradient {
-    background: linear-gradient(135deg, rgba(96, 195, 56, 0.1) 0%, rgba(44, 54, 24, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(230, 57, 70, 0.1) 0%, rgba(69, 123, 157, 0.1) 100%);
   }
   
   .navbar-blur {
@@ -114,7 +115,7 @@
   
   .skill-badge:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(96, 195, 56, 0.3);
+    box-shadow: 0 8px 25px rgba(230, 57, 70, 0.3);
   }
   
   .project-card {
@@ -123,7 +124,19 @@
   
   .project-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 20px 40px rgba(230, 57, 70, 0.15);
+  }
+  
+  .red-accent {
+    background: linear-gradient(135deg, #E63946 0%, #F1FAEE 100%);
+  }
+  
+  .blue-accent {
+    background: linear-gradient(135deg, #457B9D 0%, #1D3557 100%);
+  }
+  
+  .glow-effect {
+    box-shadow: 0 0 20px rgba(230, 57, 70, 0.3);
   }
 }
 
