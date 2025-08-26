@@ -36,7 +36,7 @@ export default function Projects() {
   ];
 
   return (
-    <section id="projects" className="py-20 bg-white" data-testid="projects-section">
+    <section id="projects" className="py-20 bg-gradient-to-r from-slate-50 to-blue-50" data-testid="projects-section">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}

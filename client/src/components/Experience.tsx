@@ -64,7 +64,7 @@ export default function Experience() {
   ];
 
   return (
-    <section id="experience" className="py-20 bg-gray-50" data-testid="experience-section">
+    <section id="experience" className="py-20 bg-gradient-to-l from-blue-50 to-red-50" data-testid="experience-section">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}

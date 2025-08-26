@@ -9,7 +9,7 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <div className="bg-gray-50">
+    <div className="bg-gradient-to-br from-slate-50 via-blue-50 to-red-50">
       <Navbar />
       <Hero />
       <About />
