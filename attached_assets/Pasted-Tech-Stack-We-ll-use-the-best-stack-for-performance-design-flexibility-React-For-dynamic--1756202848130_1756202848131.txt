@@ -1,0 +1,136 @@
+Tech Stack
+
+We’ll use the best stack for performance + design + flexibility:
+
+React → For dynamic & modern UI
+
+Tailwind CSS → For fast, clean, and beautiful styling
+
+Framer Motion → For smooth animations
+
+React Icons → For professional icons
+
+EmailJS / FormSubmit → For the contact form
+
+Deployment → Replit (dev), Vercel (final live site)
+
+2. Portfolio Structure
+
+We’ll build a single-page portfolio with smooth scrolling navigation.
+
+Sections
+
+✅ Hero Section 🌟
+
+Your name: Anjali Bodapati
+
+Tagline: Web Developer | Data Scientist | AI Enthusiast
+
+CTA buttons → “View Projects” + “Download Resume”
+
+Animated profile image
+
+✅ About Me 👩‍💻
+
+Short description about you
+
+Highlights of expertise: Data Science + Full-Stack Development
+
+✅ Skills Section 🛠
+
+Badges for: Python, React, JavaScript, Java, SQL, Power BI
+
+✅ Projects Section 🚀
+We’ll show your top projects:
+
+Zomato Analysis – Data analysis project using Python (visualizations, insights)
+
+AI Chatbot Clone (JavaScript) – Frontend chatbot simulation with interactive UI
+
+Tic Tac Toe Game (Java) – Classic game with simple AI mode
+
+PDF Report Generator (Java + iText) – Generates PDF reports with iText library
+
+✅ Experience / Certifications 🎓 (Optional)
+
+Hackathons, internships, certifications
+
+✅ Contact Section 📩
+
+Email: anjali@example.com
+
+GitHub, LinkedIn, LeetCode
+
+Contact form with direct email
+
+✅ Footer ❤
+
+Copyright + Quick links
+
+3. UI Design
+
+Layout → Clean, responsive, smooth scrolling
+
+Colors → Gradient Blue + Purple + White
+
+Typography → Stylish Google Fonts
+
+Animations → On-scroll fade-ins, hover effects, hero animation
+
+Dark Mode → Optional toggle
+
+4. Setup Commands for Replit
+Step 1 — Create React App
+npx create-react-app anjali-portfolio
+cd anjali-portfolio
+
+Step 2 — Install Dependencies
+npm install tailwindcss framer-motion react-icons
+
+Step 3 — Setup Tailwind CSS
+npx tailwindcss init
+
+
+Edit tailwind.config.js:
+
+content: ["./src//*.{js,jsx,ts,tsx}"],
+
+
+In src/index.css:
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+5. Project File Structure
+anjali-portfolio/
+│── public/
+│── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── About.jsx
+│   │   ├── Skills.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Footer.jsx
+│   ├── App.js
+│   ├── index.js
+│   ├── index.css
+│── package.json
+
+6. Next Step
+
+I’ll now prepare a complete React + Tailwind portfolio template for you with:
+
+✅ A beautiful navbar
+
+✅ Hero section with your name + photo placeholder
+
+✅ About + Skills + Projects (with your updated projects)
+
+✅ Contact form with EmailJS
+
+✅ Download resume button
+
+✅ Responsive + animated UI
