@@ -14,8 +14,13 @@ export default function Hero() {
   };
 
   const handleDownloadResume = () => {
-    // TODO: Implement resume download functionality
-    console.log("Download resume clicked");
+    // Create a link element and trigger download
+    const link = document.createElement('a');
+    link.href = '/SumaSri_Nangina_Resume.pdf';
+    link.download = 'SumaSri_Nangina_Resume.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
 
   return (
@@ -30,7 +35,7 @@ export default function Hero() {
             className="text-center lg:text-left"
           >
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-poppins font-bold text-white mb-6" data-testid="hero-title">
-              Hi, I'm <span className="text-orange-300">SumaSri</span>
+              Hi, I'm <span className="text-cyan-300">SumaSri</span>
             </h1>
             <h2 className="text-xl sm:text-2xl text-gray-100 mb-8 font-inter" data-testid="hero-subtitle">
               Full-Stack Developer | Data Analyst | AI Enthusiast

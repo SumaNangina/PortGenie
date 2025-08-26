@@ -87,7 +87,7 @@ export default function Skills() {
                     initial={{ opacity: 0, scale: 0.8 }}
                     animate={isVisible ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }}
                     transition={{ duration: 0.5, delay: categoryIndex * 0.2 + skillIndex * 0.05 }}
-                    className="skill-badge bg-white px-6 py-3 rounded-full shadow-md border-2 border-gray-100 font-medium text-gray-700 hover:border-primary transition-all"
+                    className="skill-badge bg-white px-6 py-3 rounded-full shadow-md border-2 border-gray-100 font-medium text-gray-700 hover:border-primary hover:text-primary transition-all"
                     data-testid={`skill-${skill.name.toLowerCase().replace(/[^a-z0-9]/g, '')}`}
                   >
                     <span className="mr-2">{skill.icon}</span>
