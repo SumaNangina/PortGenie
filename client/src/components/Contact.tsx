@@ -80,7 +80,7 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="py-20 bg-white" data-testid="contact-section">
+    <section id="contact" className="py-20 bg-gradient-to-r from-white to-slate-50" data-testid="contact-section">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}

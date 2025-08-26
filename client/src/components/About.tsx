@@ -34,7 +34,7 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="py-20 bg-white" data-testid="about-section">
+    <section id="about" className="py-20 bg-gradient-to-r from-white to-blue-50" data-testid="about-section">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}

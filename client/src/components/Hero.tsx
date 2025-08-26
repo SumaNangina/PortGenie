@@ -74,7 +74,7 @@ export default function Hero() {
                 <img
                   src={indoorPortraitPath}
                   alt="SumaSri Nangina - Professional Portrait"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover scale-110 object-top"
                   data-testid="hero-profile-image"
                 />
               </div>
